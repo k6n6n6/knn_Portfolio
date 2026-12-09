@@ -3,7 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>knn | Portafolio Fullstack</title>
+  <title>Fabian Lucero — Desarrollador Python y Django | knn.dev</title>
+  <meta name="description" content="Desarrollador de software en Chile. Aplicaciones web con Django y MySQL, automatización de datos en Python y sistemas de gestión. Disponible para trabajo remoto.">
+  <meta name="author" content="Fabian Andres Lucero Valdebenito">
+  <link rel="canonical" href="https://k6n6n6.github.io/knn_Portfolio/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fabian Lucero — Desarrollador Python y Django">
+  <meta property="og:description" content="Aplicaciones web con Django y MySQL, automatización de datos y sistemas de gestión. Chile, remoto.">
+  <meta property="og:url" content="https://k6n6n6.github.io/knn_Portfolio/">
+  <meta property="og:locale" content="es_CL">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Fabian Lucero — Desarrollador Python y Django">
+  <meta name="twitter:description" content="Aplicaciones web con Django y MySQL, automatización de datos y sistemas de gestión.">
   <style>
     * {
       margin: 0;
@@ -45,7 +58,7 @@
     h2 {
       font-size: 1.8rem;
       margin-bottom: 1rem;
-      border-left: 4px solid #f63b92;
+      border-left: 4px solid #f784ba;
       padding-left: 1rem;
     }
 
@@ -158,7 +171,7 @@
 
     .proyecto-links a:hover {
       color: white;
-      border-bottom-color: #f63b8f;
+      border-bottom-color: #f784ba;
     }
 
     .descripcion-corta {
@@ -196,11 +209,97 @@
       margin-top: 3rem;
     }
 
+        /* ---------- grilla de proyectos ---------- */
+    .proyectos-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+      margin-top: 1.5rem;
+    }
+
+    .proyectos-grid .proyecto-destacado {
+      grid-column: 1 / -1;
+      margin: 0;
+      padding: 1.4rem;
+      border-radius: 20px;
+    }
+
+    .proyectos-grid .proyecto-nombre {
+      font-size: 1.15rem;
+    }
+
+    .proyectos-grid .descripcion-corta {
+      font-size: 0.88rem;
+      margin: 0.6rem 0 0;
+    }
+
+    .proyectos-grid .feature {
+      font-size: 0.75rem;
+      padding: 0.25rem 0.7rem;
+    }
+
+    /* ---------- estado del proyecto ---------- */
+    .estado {
+      display: inline-block;
+      font-size: 0.65rem;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      padding: 0.12rem 0.55rem;
+      border-radius: 999px;
+      margin-left: 0.5rem;
+      vertical-align: middle;
+      border: 1px solid currentColor;
+    }
+
+    .estado-dev   { color: #d9a637; }
+    .estado-pausa { color: #8b8b9b; }
+    .estado-listo { color: #5ec98a; }
+
+    /* ---------- botones de contacto ---------- */
+    .contacto-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-top: 1rem;
+    }
+
+    .boton {
+      display: inline-block;
+      padding: 0.55rem 1.15rem;
+      border-radius: 999px;
+      border: 1px solid #2c2c3a;
+      background: #15151c;
+      color: #e6e6ee;
+      text-decoration: none;
+      font-size: 0.85rem;
+      transition: border-color 0.2s, color 0.2s, background 0.2s;
+    }
+
+    .boton:hover {
+      border-color: #f784ba;
+      color: #fff;
+      background: #1c1c26;
+    }
+
+    .boton-primario {
+      background: #f784ba;
+      border-color: #f784ba;
+      color: #14141a;
+      font-weight: 600;
+    }
+
+    .boton-primario:hover {
+      background: #f99fc4;
+      border-color: #f99fc4;
+      color: #14141a;
+    }
+
     @media (max-width: 700px) {
       h1 { font-size: 2.2rem; }
       .container { padding: 1.5rem; }
       .nav a { margin-left: 1rem; }
       .proyecto-nombre { font-size: 1.4rem; }
+      .proyectos-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -219,108 +318,183 @@
   <!-- hero: perfil profesional -->
   <div class="hero">
     <div>
-      <span class="badge">python fullstack · trainee</span>
+      <span class="badge">python · django · datos</span>
     </div>
     <h1>Fabian Andres<br>Lucero Valdebenito</h1>
     <div class="hero-sub">
-      Construyo aplicaciones web funcionales con Django, integración de datos y lógica de backend robusta. 
-      Enfoque en arquitectura limpia, validación de formularios y seguridad. 
+      Construyo aplicaciones web con Django y MySQL, automatizo procesos con Python
+      y diseño sistemas de gestión de datos. Me enfoco en código claro, validación y seguridad. 
     </div>
     <div class="tech-stack">
       <span class="tech-item">Python</span>
       <span class="tech-item">Django</span>
+      <span class="tech-item">MySQL</span>
+      <span class="tech-item">SQL</span>
       <span class="tech-item">HTML/CSS</span>
       <span class="tech-item">JavaScript</span>
-      <span class="tech-item">MySQL</span>
       <span class="tech-item">Git</span>
+      <span class="tech-item">Linux</span>
     </div>
   </div>
 
   <h2>sobre mí</h2>
   <div style="max-width: 720px; color: #9ca3af; font-size: 0.95rem;">
-    Soy desarrollador Full Stack Python en formación con enfoque en backend y desarrollo de aplicaciones web con Django.
+    Desarrollador de software con base en backend: Python, Django y bases de datos relacionales.
+    Construyo aplicaciones donde la lógica de negocio, la integridad de los datos y la seguridad
+    importan tanto como la interfaz.
     <br><br>
-    He trabajado en proyectos donde implemento lógica de negocio real, autenticación de usuarios, relaciones entre modelos y manejo de transacciones.
+    Mis proyectos incluyen un sistema bancario simulado con transferencias atómicas, un CRUD de
+    proyectos y tareas, y un sistema de gestión para talleres de servicio técnico en desarrollo.
     <br><br>
-    Me destaco por mi capacidad de resolución de problemas, aprendizaje continuo y enfoque en escribir código claro, mantenible y seguro.
+    Me interesa la automatización: reemplazar trabajo manual repetitivo por procesos que corren solos,
+    y usar IA donde aporta valor real, no como adorno.
     <br><br>
-    Actualmente busco oportunidades como desarrollador trainee o junior para seguir creciendo en entornos tecnológicos reales.
+    Trabajo en backend, automatización de datos y sistemas de gestión. Disponible para proyectos
+    remotos o presenciales en Chile.
   </div><br>
 
   <!-- PROYECTO DESTACADO: knn_Wallet -->
-  <h2>proyecto destacado</h2>
-  <div class="proyecto-destacado">
-    <div class="proyecto-header">
-      <div class="proyecto-nombre">knn_Wallet</div>
-      <div class="proyecto-links">
-        <a href="https://github.com/k6n6n6/Proyecto-M-dulo-7-_-ABP" target="_blank">github →</a>
+  <h2>proyectos</h2>
+
+  <div class="proyectos-grid">
+
+    <!-- destacado: knn_Wallet -->
+    <div class="proyecto-destacado">
+      <div class="proyecto-header">
+        <div class="proyecto-nombre">knn_Wallet <span class="estado estado-listo">terminado</span></div>
+        <div class="proyecto-links">
+          <a href="https://github.com/k6n6n6/knn-wallet" target="_blank">github →</a>
+        </div>
       </div>
-    </div>
-    <div class="descripcion-corta">
-      Sistema bancario simulado con gestión de cuentas, transferencias atómicas, contactos frecuentes e historial de transacciones. 
-      Aplicación fullstack desarrollada con Django y MySQL.
-    </div>
-    
-    <!-- características clave -->
-    <div class="features-grid">
-      <span class="feature">autenticación segura</span>
-      <span class="feature">transacciones ACID</span>
-      <span class="feature">relaciones one-to-one</span>
-      <span class="feature">formularios personalizados</span>
-      <span class="feature">contactos automáticos</span>
-      <span class="feature">tests unitarios</span>
-    </div>
-
-    <!-- métricas / logros técnicos sin emojis -->
-    <div style="margin: 1rem 0 0 0; font-size: 0.9rem; background: #0b0b10; padding: 1rem; border-radius: 20px;">
-      <div style="color: #9aa9bb; margin-bottom: 6px;">Impacto técnico</div>
-      <div style="display: flex; flex-wrap: wrap; gap: 1.2rem; font-size: 0.85rem;">
-        <div>▸ validación de saldo + operaciones atómicas</div>
-        <div>▸ generación automática de número de cuenta</div>
-        <div>▸ script de población de datos para pruebas</div>
-        <div>▸ herencia de templates y protección CSRF</div>
+      <div class="descripcion-corta">
+        Sistema bancario simulado con gestión de cuentas, transferencias atómicas, contactos frecuentes
+        e historial de transacciones. Aplicación fullstack desarrollada con Django y MySQL.
       </div>
-    </div>
-  </div>
-
-  <h2>otros proyectos</h2>
-
-  <div class="proyecto-destacado" style="margin-top: 1.5rem;">
-    <div class="proyecto-header">
-      <div class="proyecto-nombre">Gestión de Tareas</div>
-      <div class="proyecto-links">
-        <a href="https://github.com/k6n6n6/Proyecto-M-dulo-6-_-ABP" target="_blank">github →</a>
+      <div class="features-grid">
+        <span class="feature">autenticación segura</span>
+        <span class="feature">actualización de saldos</span>
+        <span class="feature">relaciones one-to-one</span>
+        <span class="feature">formularios personalizados</span>
+        <span class="feature">contactos automáticos</span>
+        <span class="feature">tests de modelos</span>
       </div>
-    </div>
-
-    <div class="descripcion-corta">
-      Aplicación web con CRUD completo para la gestión de proyectos y tareas, incluyendo autenticación de usuarios y panel administrativo.
-    </div>
-
-    <div class="features-grid">
-      <span class="feature">CRUD completo</span>
-      <span class="feature">relaciones ORM</span>
-      <span class="feature">login/logout</span>
-      <span class="feature">django admin</span>
-    </div>
-  </div>
-
-  <!-- breve preview de lógica / estructura: muestra tu dominio ORM -->
-  <div style="margin-top: 1rem;">
-    <div style="font-size: 0.9rem; color: #adb7c4;">models.py · lógica de transferencias</div>
-    <pre style="background: #0e0e14; padding: 1rem; border-radius: 18px; overflow-x: auto; font-size: 0.8rem; margin-top: 0.5rem; border: 1px solid #22222c; font-family: monospace;">
+      <div style="margin: 1rem 0 0 0; font-size: 0.9rem; background: #0b0b10; padding: 1rem; border-radius: 20px;">
+        <div style="color: #9aa9bb; margin-bottom: 6px;">Impacto técnico</div>
+        <div style="display: flex; flex-wrap: wrap; gap: 1.2rem; font-size: 0.85rem;">
+          <div>▸ validación de saldo antes de transferir</div>
+          <div>▸ generación automática de número de cuenta</div>
+          <div>▸ script de población de datos para pruebas</div>
+          <div>▸ herencia de templates y protección CSRF</div>
+        </div>
+      </div>
+      <div style="margin-top: 1rem;">
+        <div style="font-size: 0.9rem; color: #adb7c4;">models.py · lógica de transferencias</div>
+        <pre style="background: #0e0e14; padding: 1rem; border-radius: 18px; overflow-x: auto; font-size: 0.8rem; margin-top: 0.5rem; border: 1px solid #22222c; font-family: monospace;">
 class Transaccion(models.Model):
-    TIPOS = [('deposito','Depósito'), ('retiro','Retiro'), ('transferencia','Transferencia')]
+    TIPO_CHOICES = [('deposito','Depósito'), ('retiro','Retiro'), ('transferencia','Transferencia')]
     cuenta_origen = models.ForeignKey(Cuenta, on_delete=models.CASCADE, ...)
-    cuenta_destino = models.ForeignKey(Cuenta, ...)
-    monto = models.DecimalField(max_digits=12, decimal_places=2)
-    # uso de select_for_update() + atomic para consistencia financiera</pre>
-    <div class="tech-stack" style="margin-top: 12px;">
-      <span class="tech-item">Django ORM</span>
-      <span class="tech-item">transacciones atómicas</span>
-      <span class="tech-item">MySQL</span>
+    cuenta_destino = models.ForeignKey(Cuenta, on_delete=models.CASCADE, ...)
+    monto = models.DecimalField(max_digits=10, decimal_places=2)
+    # el saldo se valida y se actualiza en ambas cuentas</pre>
+      </div>
     </div>
-  </div><br>
+
+    <!-- knn-tech-manager -->
+    <div class="proyecto-destacado">
+      <div class="proyecto-header">
+        <div class="proyecto-nombre">knn-tech-manager <span class="estado estado-dev">en desarrollo</span></div>
+        <div class="proyecto-links">
+          <a href="https://github.com/k6n6n6/knn-tech-manager" target="_blank">github →</a>
+        </div>
+      </div>
+      <div class="descripcion-corta">
+        Gestión para talleres de servicio técnico: registro de clientes y equipos, cambio de estado
+        de reparación con bitácora de cada intervención, y búsqueda por texto.
+      </div>
+      <div class="features-grid">
+        <span class="feature">SQLite</span>
+        <span class="feature">máquina de estados</span>
+        <span class="feature">bitácora por equipo</span>
+        <span class="feature">validación tel/correo</span>
+        <span class="feature">37 tests</span>
+      </div>
+    </div>
+
+    <!-- Gestión de Tareas -->
+    <div class="proyecto-destacado">
+      <div class="proyecto-header">
+        <div class="proyecto-nombre">Gestión de Tareas <span class="estado estado-listo">terminado</span></div>
+        <div class="proyecto-links">
+          <a href="https://github.com/k6n6n6/gestion-tareas" target="_blank">github →</a>
+        </div>
+      </div>
+      <div class="descripcion-corta">
+        Aplicación web con CRUD completo para la gestión de proyectos y tareas, incluyendo
+        autenticación de usuarios y panel administrativo.
+      </div>
+      <div class="features-grid">
+        <span class="feature">CRUD completo</span>
+        <span class="feature">relaciones ORM</span>
+        <span class="feature">login/logout</span>
+        <span class="feature">django admin</span>
+      </div>
+    </div>
+
+    <!-- Alke Wallet -->
+    <div class="proyecto-destacado">
+      <div class="proyecto-header">
+        <div class="proyecto-nombre">Alke Wallet <span class="estado estado-listo">terminado</span></div>
+        <div class="proyecto-links">
+          <a href="https://github.com/k6n6n6/alke-wallet-frontend" target="_blank">github →</a>
+        </div>
+      </div>
+      <div class="descripcion-corta">
+        Interfaz de billetera digital construida con HTML, CSS y JavaScript.
+      </div>
+      <div class="features-grid">
+        <span class="feature">HTML</span>
+        <span class="feature">CSS</span>
+        <span class="feature">JavaScript</span>
+        <span class="feature">maquetación</span>
+      </div>
+    </div>
+
+    <!-- PythonLab -->
+    <div class="proyecto-destacado">
+      <div class="proyecto-header">
+        <div class="proyecto-nombre">PythonLab <span class="estado estado-dev">en desarrollo</span></div>
+        <div class="proyecto-links" style="color: #6f6f80; font-size: 0.78rem;">código privado · demo a pedido</div>
+      </div>
+      <div class="descripcion-corta">
+        Motor de progresión de personaje para un RPG educativo: curva de experiencia, niveles y
+        penalización por derrota con tope para no bajar de nivel. Primer módulo de un juego para
+        aprender ciberseguridad, desarrollado desde un teléfono Android.
+      </div>
+      <div class="features-grid">
+        <span class="feature">Python</span>
+        <span class="feature">sistema de EXP</span>
+        <span class="feature">RPG educativo</span>
+        <span class="feature">desarrollo desde Android</span>
+      </div>
+    </div>
+
+    <!-- Prototipo RPG 2D -->
+    <div class="proyecto-destacado">
+      <div class="proyecto-header">
+        <div class="proyecto-nombre">Prototipo RPG 2D <span class="estado estado-pausa">en pausa</span></div>
+        <div class="proyecto-links" style="color: #6f6f80; font-size: 0.78rem;">prototipo local</div>
+      </div>
+      <div class="descripcion-corta">
+        Prototipo de RPG 2D desarrollado en Godot. Ejercicio de diseño de mecánicas y lógica de juego.
+      </div>
+      <div class="features-grid">
+        <span class="feature">Godot</span>
+        <span class="feature">diseño de mecánicas</span>
+        <span class="feature">prototipo</span>
+      </div>
+    </div>
+
+  </div>
 
   <h2>caso de estudio</h2>
 
@@ -356,14 +530,20 @@ class Transaccion(models.Model):
   <hr>  
   <h2>contacto</h2>
 
-  <div style="font-size: 0.9rem; color: #9ca3af;">
-    <div>email: fabianlucero.693@gmail.com</div>
-    <div>linkedin: www.linkedin.com/in/knnknn</div>
-    <div>github: github.com/k6n6n6</div>
+  <p style="color: #9ca3af; font-size: 0.95rem; margin-bottom: 0.2rem;">
+    Si tienes un proyecto o una vacante, escríbeme.
+  </p>
+
+  <div class="contacto-links">
+    <a class="boton boton-primario" href="assets/cv-fabian-lucero-es.pdf" download>Descargar CV</a>
+    <a class="boton" href="mailto:fabianlucero.693@gmail.com">Email</a>
+    <a class="boton" href="https://www.linkedin.com/in/knnknn/" target="_blank">LinkedIn</a>
+    <a class="boton" href="https://github.com/k6n6n6" target="_blank">GitHub</a>
+    <a class="boton" href="assets/cv-fabian-lucero-en.pdf" download>CV English</a>
   </div>
 
   <footer>
-    Fabian Lucero — desarrollador fullstack en formación | diseño oscuro/minimalista
+    Fabian Lucero — desarrollador de software · Chile · remoto
   </footer>
 </div>
 </body>
